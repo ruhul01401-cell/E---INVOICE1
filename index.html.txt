@@ -1,0 +1,56 @@
+<h2>Buyer Details</h2>
+<div class="grid">
+  <div>
+    <label>Buyer Name</label>
+    <input type="text" value="أحمد علي" />
+  </div>
+  <div>
+    <label>Buyer VAT Number (Optional)</label>
+    <input type="text" value="300987654300001" />
+  </div>
+</div>
+
+<h2>Invoice Items</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Description</th>
+      <th>Quantity</th>
+      <th>Unit Price (SAR)</th>
+      <th>VAT %</th>
+      <th>Total (SAR)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Web Development Service</td>
+      <td>1</td>
+      <td>1000.00</td>
+      <td>15%</td>
+      <td>1150.00</td>
+    </tr>
+    <tr>
+      <td>Annual Maintenance</td>
+      <td>1</td>
+      <td>500.00</td>
+      <td>15%</td>
+      <td>575.00</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="4" style="text-align:right; font-weight:bold;">Total VAT (SAR)</td>
+      <td>225.00</td>
+    </tr>
+    <tr>
+      <td colspan="4" style="text-align:right; font-weight:bold;">Invoice Total (SAR)</td>
+      <td>1725.00</td>
+    </tr>
+  </tfoot>
+</table>
+
+<div class="actions">
+  <button class="btn-primary">Generate Invoice</button>
+  <button class="btn-secondary">Download QR Code</button>
+  <button class="btn-secondary">Print</button>
+</div>
